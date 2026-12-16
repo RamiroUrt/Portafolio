@@ -26,12 +26,18 @@ export const mainEducation = [
 
 export const certifications = [
   {
+    id: 9,
+    title: "Creatio Certified Software Developer - Level: Advanced",
+    subtitle: "Creatio",
+    date: "dic. 2026",
+    link: "https://drive.google.com/file/d/1ebbHqb1jqlOYVK2xDYrZouu1JCLK_3JI/view"
+  },
+  {
     id: 1,
     title: "Claude Code in Action",
     subtitle: "Anthropic",
     date: "sept. 2026",
     link: "https://academy.claude.com/verify/de0c559972783842b93b709781bb0b68",
-    description: "Claude Academy"
   },
   {
     id: 2,

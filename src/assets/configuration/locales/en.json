@@ -23,6 +23,11 @@
   "experience": {
     "title": "Experience",
     "jobs": {
+      "exp4": {
+        "role": "Creatio Developer",
+        "date": "November 2026 – Present",
+        "description": "Development and customization of business solutions using the Creatio platform, including application configuration, data modeling, and business logic implementation. Configuration of objects, entities, and relationships within Creatio."
+      },
       "exp3": {
         "role": "Frontend Developer",
         "date": "January 2026 – April 2026",

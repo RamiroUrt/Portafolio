@@ -2,6 +2,15 @@ import type { TimelineItem } from "../types/timeline.types"
 
 export const MY_EXPERIENCE: TimelineItem[] = [
   {
+    id: "exp4",
+    company: "Alkemia LLC",
+    role: "Creatio Developer",
+    date: "Noviembre 2026 – Presente",
+    description: "Desarrollo y personalización de soluciones empresariales utilizando la plataforma Creatio, participando en la configuración de aplicaciones, modelado de datos e implementación de lógica de negocio. Desarrollo y configuración de objetos, entidades y relaciones dentro de Creatio. Diseño de secciones, páginas y funcionalidades para la gestión de información. Implementación de reglas de negocio, validaciones y automatizaciones. Desarrollo de servicios personalizados e integración con componentes de la plataforma. Trabajo con consultas de datos y manipulación de registros mediante las herramientas de Creatio. Gestión de paquetes, compilación y despliegue de personalizaciones.",
+    tags: ["Creatio CRM", "C#", ".NET", "JavaScript", "SQL Server", "IIS", "Clio", "OData", "ESQ", "Git"],
+    link: "https://www.linkedin.com/company/goalkemia/"
+  },
+  {
     id: "exp3",
     company: "SwaplyAr",
     role: "Frontend Developer",
