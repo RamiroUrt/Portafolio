@@ -20,7 +20,8 @@ export const mainEducation = [
     title: "Diplomatura en Datos para el Agro",
     subtitle: "UTN | Banco Macro",
     date: "2026 - En curso",
-    description: "Power Bi | Análisis de datos | Estadística | R | Python"
+    description: "Power Bi | Análisis de datos | Estadística | R | Python",
+    link: "https://drive.google.com/drive/u/0/folders/1L-nOEO1nUQKM77y2JcoL8mOzCnbNjroR"
   }
 ];
 
